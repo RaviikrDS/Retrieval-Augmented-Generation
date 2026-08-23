@@ -1,6 +1,6 @@
 # Retrieval Augmented Generation
 
-For an AI/ML interview, don't describe RAG as simply:
+Don't describe RAG as simply:
 
 > **PDF → Chunk → Embedding → Vector DB → LLM**
 
